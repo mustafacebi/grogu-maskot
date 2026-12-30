@@ -1,5 +1,7 @@
 # Grogu Maskot: progress
 
+**2026-12-30:** Blender denemesi (EEVEE toon ve Cycles gercekci) kullaniciya gosterildi, begenilmedi; piksel Holland kostumu kullanicinin fotografina gore guncellendi ve kuruldu. Dal fork'a (mustafacebi) pushlandi, Huseyin'e PR #1 acildi. Kullanici Blender'i kaldirdi; tum govde durumlari icin 3D animasyon betigi (anim3d.py, calistirilmadi) ve baska bilgisayar icin talimat yazildi, is Yusuf'a gorev olarak verildi (BLENDER-02).
+
 Task status lives in tasks.json. This file is a dated log only, newest first.
 
 ## Log

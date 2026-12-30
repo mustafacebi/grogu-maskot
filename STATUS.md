@@ -28,6 +28,7 @@ Last updated: 2026-12-29. Bu dosya bugünkü durumu anlatır. Geçmiş `PROGRESS
 - Test: `overlay` için otomatik test bulunamadı, elle deneniyor. `claude-code-mascot-statusline` içinde `npm test` (vitest) tanımlı (unverified).
 
 ## Next
+0. BLENDER-02 (Yusuf): 3D Spider-Man kostumunu `blender/spiderman/ARKADAS-ICIN.md` talimatiyla kendi bilgisayarinda render edip `karakterler/kareler/spiderman-3d` olarak ekleyecek. Talimat ve betikler kullaniciya ayrica zip olarak verildi (~/Desktop/spiderman-3d-hepsi.zip).
 0. 2026-12-29: kullanici istegiyle `marvel-karakterleri` dali kullanicinin fork'una (`fork` remote, mustafacebi/grogu-maskot) pushlandi ve Huseyin'in reposuna PR acildi: https://github.com/Huseyin-creator/grogu-maskot/pull/1 (Huseyin'in onayi bekleniyor). Repo public; kullanici "bisey olmaz" dedi.
 0. SPIDER-08/09/10 kullanici onayi bekliyor (Tom Holland kostumu kullanicinin fotografina gore kirmizi-siyah Far From Home yapildi, eae3743).
 1. BLENDER-01: kullanici Blender 5.3.1 kurdu, tek karakterle (Spider-Man) deneme istedi. Blender arka planda Python betigiyle calistirilir (`/Applications/Blender.app/Contents/MacOS/Blender -b -P betik.py`); render sonra piksele cevrilip mevcut cizimle yan yana gosterilir.

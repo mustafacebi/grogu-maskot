@@ -208,7 +208,16 @@
       "status": "in_progress",
       "priority": "high",
       "done_when": "Blender (/Applications/Blender.app, 5.3.1) ile arka planda Python betigiyle Spider-Man modeli ve en az 4 poz render edildi, piksele cevrildi; mevcut piksel cizimle yan yana karsilastirma sayfasi kullaniciya gosterildi ve kullanici karar verdi",
-      "evidence": "2026-12-29: kullanici Blender kurdu ve \"tek karakterle dene\" dedi. 2026-12-29: blender/spiderman/model.py (CC0 Human Base Meshes govdesi, iskelet, kose rengiyle kostum, 5 poz) ve piksel.py yazildi; karsilastirma sayfalari karakterler/onizleme/blender-spiderman-*.png. Kullanici karari bekleniyor."
+      "evidence": "2026-12-29: kullanici Blender kurdu ve \"tek karakterle dene\" dedi. 2026-12-29: blender/spiderman/model.py (CC0 Human Base Meshes govdesi, iskelet, kose rengiyle kostum, 5 poz) ve piksel.py yazildi; karsilastirma sayfalari karakterler/onizleme/blender-spiderman-*.png. Kullanici karari bekleniyor. 2026-12-30: kullanici Blender uygulamasini kaldirdi; 3D kostum isi Yusuf'a devredildi (BLENDER-02)."
+    },
+    {
+      "id": "BLENDER-02",
+      "title": "Yusuf: 3D Spider-Man kostumunu (Tom Holland 3D) render edip uygulamaya ekle",
+      "status": "todo",
+      "priority": "high",
+      "owner": "Yusuf",
+      "done_when": "Talimat blender/spiderman/ARKADAS-ICIN.md uygulandi: karakterler/kareler/spiderman-3d icinde tum durumlar ve manifest.json var (kostumu=spiderman, kostumAdi='Tom Holland (3D)'); overlay/install.sh ile kuruldu; pati menusu Kostum listesinde secilip masaustunde denendi; kullanici (Mustafa) onayladi",
+      "evidence": "2026-12-30: model.py + anim3d.py yazildi, yalniz soz dizimi kontrol edildi (Blender bu bilgisayarda yok)."
     }
   ]
 }
