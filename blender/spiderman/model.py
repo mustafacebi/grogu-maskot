@@ -328,11 +328,12 @@ def sifirla():
         b.matrix_basis = Matrix.Identity(4)
     ao.matrix_world = Matrix.Identity(4)
     bpy.context.view_layer.update()
+GOVDE_UZAYI = [False]   # True: yonler govde (iskelet) uzayinda
 def yonelt(k, d):
     """Kemigi dunya yonune d cevir (kemigin uzunluk ekseni)."""
     b = pb(k); Mb = b.matrix.copy()
     cur = Mb.col[1].to_3d().normalized()
-    hedef = (ao.matrix_world.to_3x3().inverted() @ Vector(d)).normalized()
+    hedef = Vector(d).normalized() if GOVDE_UZAYI[0] else (ao.matrix_world.to_3x3().inverted() @ Vector(d)).normalized()
     q = cur.rotation_difference(hedef)
     R = q.to_matrix().to_4x4(); head = Mb.translation.copy()
     Mn = R @ Mb; Mn.translation = head
@@ -385,7 +386,7 @@ POZ = {
 
 # ---------------------------------------------------------------- isik ve kamera
 eng = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items]
-sc.render.engine = 'CYCLES' if GERCEK else 'BLENDER_EEVEE' if 'BLENDER_EEVEE' in eng else ('BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in eng else eng[0])
+sc.render.engine = 'CYCLES' if GERCEK and os.environ.get('MOTOR') != 'eevee' else 'BLENDER_EEVEE' if 'BLENDER_EEVEE' in eng else ('BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in eng else eng[0])
 sc.view_settings.view_transform = 'Standard'
 sc.render.film_transparent = True
 wo = bpy.data.worlds.new('dunya'); sc.world = wo; wo.use_nodes = True
@@ -430,6 +431,9 @@ def kamera(aci):
     cam.location = (R * math.sin(a), -R * math.cos(a), z_merkez)
     cam.rotation_euler = (math.radians(90), 0, a)
 
+if os.environ.get('ANIM') == '1':
+    exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'anim3d.py')).read())
+    POZ = {}
 for ad, (yon, kok, aci) in POZ.items():
     if POZLAR and ad not in POZLAR:
         continue
